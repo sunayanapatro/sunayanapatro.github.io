@@ -1,0 +1,87 @@
+/* Classic academic page: grey background, light card, serif text, standard blue links */
+
+body {
+  margin: 0;
+  padding: 8px;
+  background: #d3d3d3;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 4px 20px 24px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  overflow: hidden; /* keeps the floated photo inside the card */
+}
+
+h1 {
+  margin: 0.6em 0 0.5em;
+  text-align: center;
+  font-size: 2em;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #999;
+  margin: 0 0 0.5em;
+}
+
+h2 {
+  margin: 1em 0 0.6em;
+  font-size: 1.5em;
+}
+
+p { margin: 0 0 1em; }
+
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+a:focus-visible { outline: 2px solid #0000ee; outline-offset: 2px; }
+
+/* Photo floats to the right of "About me" */
+.photo {
+  float: right;
+  margin: 0 0 16px 24px;
+}
+.photo img {
+  display: block;
+  width: 230px;
+  height: auto;
+}
+
+/* Name / address / email / links table */
+.info {
+  border-spacing: 6px 2px;
+  margin: 0 0 0.5em;
+}
+.info td {
+  vertical-align: top;
+  padding: 2px 0;
+}
+.info td:first-child { padding-right: 12px; white-space: nowrap; }
+.info tr.gap td { padding-top: 8px; }
+.info code { font-size: 0.9em; }
+
+ul { margin: 0 0 0.5em; padding-left: 38px; }
+li { margin: 0.15em 0; }
+li > ul { margin: 0.1em 0 0.35em; }
+
+.updated {
+  clear: both;
+  margin-top: 2em;
+  color: #555;
+  font-size: 0.9em;
+}
+
+/* Phones: photo above the text instead of beside it */
+@media (max-width: 640px) {
+  body { padding: 0; }
+  .container { border-radius: 0; padding: 4px 16px 20px; }
+  .photo { float: none; display: block; margin: 0 auto 16px; width: 180px; }
+  .photo img { width: 180px; }
+  ul { padding-left: 22px; }
+}
